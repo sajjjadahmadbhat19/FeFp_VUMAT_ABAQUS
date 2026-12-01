@@ -9,3 +9,5 @@ Feel free to point errors or improvements.
 Since most of modern material models of history dependent materials are implemented in multiplicative decomposition form, I believe this should serve as a good starting point.
 
 Copy the files into a folder, and run the input file directly with the vumat provided, it should work fine.
+
+The results folder are those obtained from running the TORSION_PROB.inp with vumat_FeFp_FiniteStrain.for directly
